@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Abdo AI Studio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      color: #00ffd5;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 600px;
+      opacity: 0.9;
+    }
+
+    .hero button {
+      margin-top: 30px;
+      padding: 15px 35px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      background: #00ffd5;
+      color: #000;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      transform: scale(1.05);
+      background: #00c9aa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Abdo AI</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>إنتاج مقاطع بالذكاء الاصطناعي 🎬</h2>
+  <p>
+    عبده بيقدّم خدمات إنشاء فيديوهات احترافية باستخدام أحدث تقنيات الذكاء الاصطناعي
+    للمحتوى، الإعلانات، والسوشيال ميديا.
+  </p>
+  <button onclick="alert('قريبًا سيتم إضافة الخدمة 🚀')">
+    ابدأ الآن
+  </button>
+</div><section>
+  <h2 style="text-align:center;">خدماتنا</h2>
+  <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-top:40px;">
+    
+    <div style="background:rgba(255,255,255,0.1); padding:25px; width:250px; border-radius:15px;">
+      <h3>AI Videos</h3>
+      <p>تحويل النصوص لفيديوهات ذكية</p>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.1); padding:25px; width:250px; border-radius:15px;">
+      <h3>Social Media</h3>
+      <p>مقاطع قصيرة للسوشيال ميديا</p>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.1); padding:25px; width:250px; border-radius:15px;">
+      <h3>Ads</h3>
+      <p>إعلانات احترافية بالذكاء الاصطناعي</p>
+    </div>
+
+  </div>
+</section>
+
+<footer style="text-align:center; padding:20px; background:rgba(0,0,0,0.3); font-size:14px;">
+  © 2026 Abdo AI Studio – All Rights Reserved
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Abdo AI Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Abdo AI</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="pages/services.html">Services</a>
+    <a href="pages/contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>إنتاج مقاطع بالذكاء الاصطناعي 🎬</h2>
+  <p>
+    عبده بيقدّم خدمات إنشاء فيديوهات احترافية باستخدام أحدث تقنيات الذكاء الاصطناعي
+    للمحتوى، الإعلانات، والسوشيال ميديا.
+  </p>
+  <button onclick="startService()">ابدأ الآن</button>
+</div>
+
+<section>
+  <h2>خدماتنا</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>AI Videos</h3>
+      <p>تحويل النصوص لفيديوهات ذكية</p>
+    </div>
+    <div class="card">
+      <h3>Social Media</h3>
+      <p>مقاطع قصيرة للسوشيال ميديا</p>
+    </div>
+    <div class="card">
+      <h3>Ads</h3>
+      <p>إعلانات احترافية بالذكاء الاصطناعي</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Abdo AI Studio – All Rights Reserved
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+header {
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #00ffd5;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 600px;
+  opacity: 0.9;
+}
+
+.hero button {
+  margin-top: 30px;
+  padding: 15px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #00ffd5;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+  background: #00c9aa;
+}
+
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  width: 250px;
+  border-radius: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  font-size: 14px;
+}function startService() {
+  alert("قريبًا سيتم إضافة الخدمة 🚀");
+}<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Services - Abdo AI</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+  <h1>Abdo AI</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section>
+  <h2>خدماتنا المفصلة</h2>
+  <ul>
+    <li>تحويل النصوص لفيديوهات AI</li>
+    <li>مقاطع قصيرة للسوشيال ميديا</li>
+    <li>إعلانات احترافية بالذكاء الاصطناعي</li>
+  </ul>
+</section>
+
+<footer>
+  © 2026 Abdo AI Studio – All Rights Reserved
+</footer>
+</html>
+</body><!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Abdo AI</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+  <h1>Abdo AI</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section>
+  <h2>تواصل معنا</h2>
+  <form>
+    <input type="text" placeholder="اسمك" required><br><br>
+    <input type="email" placeholder="بريدك الإلكتروني" required><br><br>
+    <textarea placeholder="رسالتك" required></textarea><br><br>
+    <button type="submit">إرسال</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Abdo AI Studio – All Rights Reserved
+</footer>
+</body>
+</html>
